@@ -1,0 +1,92 @@
+name: billy
+description: "A new Flutter project."
+publish_to: 'none' 
+
+
+version: 1.0.0+7
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # cupertino 
+  cupertino_icons: ^1.0.6
+  pull_down_button: ^0.9.4
+  
+  # icons
+  iconsax:
+  flutter_vector_icons:
+  
+  # utilities packages
+  pinput: ^4.0.0
+  get:
+  http:
+  get_storage:
+  # flutter_native_splash:
+  logger:
+  url_launcher:
+  shimmer:
+  intl: any
+  smooth_page_indicator:
+  carousel_slider: ^4.2.1
+  lottie:
+  rename: 
+  flutter_launcher_icons:
+  connectivity_plus:
+  image_picker:
+  velocity_x: 
+  custom_refresh_indicator: ^4.0.1
+  cached_network_image:
+  image_cropper:
+  flutter_animator:
+  expandable:
+  fl_chart:
+  flutter_platform_widgets: ^6.1.0
+  google_fonts: ^6.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^3.0.0
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/icon.png"
+  # flutter pub run flutter_launcher_icons
+
+
+flutter:
+  uses-material-design: true
+
+  assets:
+   # - assets/
+    - assets/logos/
+    - assets/icons/
+    - assets/lotties/
+    - assets/images/
+    - assets/images/onboard_images/
+    - assets/images/flags/
+    
+
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/icons/icon.png
+
+  android_12:
+    color: "#FFFFFF"
+    image: assets/icons/icon.png
+
+  web: false
+
+  #  flutter pub run flutter_native_splash:create --path:splash.yaml
+  #  flutter pub run flutter_native_splash:remove
